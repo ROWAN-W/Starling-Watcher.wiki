@@ -1,2 +1,2 @@
 Welcome to the Starling Watcher wiki!
-Starling Watch is a kubernetes Dashboard design for Starling[StarlingUAS](https://github.com/StarlingUAS)!
+[Starling Watcher](https://github.com/ROWAN-W/SummerProject) is a kubernetes Dashboard design for [StarlingUAS](https://github.com/StarlingUAS)!
