@@ -3,5 +3,5 @@ Welcome to the Starling Watcher wiki!
 
 1. [Installation](wiki/Installation)
 2. [Demo](wiki/Demo)
-3. [REST APIs](wiki/REST APIs)
+3. [REST APIs](wiki/APIs)
 4. [FAQ](wiki/FAQ)
