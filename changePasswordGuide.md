@@ -7,12 +7,12 @@ Open postman, create a new collection and choose "add request"
 ![](https://github.com/ROWAN-W/SummerProject/blob/main/picture/addRequest.png)
 ### Step 3: send request
 Make a **POST** request to http://localhost:8080/design/backdoor. Set the body a **JSON** style containing the user **name**.
-![](https://github.com/ROWAN-W/SummerProject/tree/main/picture/sendRequest.png)
+![](https://github.com/ROWAN-W/SummerProject/blob/main/picture/sendRequest.png)
 ### Step 3: Check Response
 Check the response of the request. There may be two possible results:
 1. 403 FORBIDDEN
 This result suggests that the user you want to change password does not exist or the request body is not a JSON style with key "name". Check the request body!
-![](https://github.com/ROWAN-W/SummerProject/tree/main/picture/error.png)
+![](https://github.com/ROWAN-W/SummerProject/blob/main/picture/error.png)
 2. 200 OK
 Congraduations! The user password has been successfully set to "starling"!
-![](https://github.com/ROWAN-W/SummerProject/tree/main/picture/success.png)
+![](https://github.com/ROWAN-W/SummerProject/blob/main/picture/success.png)
