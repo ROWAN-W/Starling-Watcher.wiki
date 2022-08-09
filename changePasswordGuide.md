@@ -4,7 +4,7 @@
 2. Install [postman](https://www.postman.com/downloads/)
 ### Step 2: Add request
 Open postman, create a new collection and choose "add request"
-[[/images/addRequest.png|ALT add]]
+![](https://github.com/ROWAN-W/SummerProject/blob/main/picture/addRequest.png)
 ### Step 3: send request
 Make a **POST** request to http://localhost:8080/design/backdoor. Set the body a **JSON** style containing the user **name**.
 ![](https://github.com/ROWAN-W/SummerProject/tree/main/picture/sendRequest.png)
